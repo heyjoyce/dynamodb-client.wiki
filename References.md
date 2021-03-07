@@ -1,4 +1,5 @@
-
+- https://docs.aws.amazon.com/dynamodb/
+- https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/index.html
 - https://www.jeremydaly.com/how-to-switch-from-rdbms-to-dynamodb-in-20-easy-steps/
 - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html
 - https://acloud.guru/series/serverlessconf-nyc-2019/view/dynamodb-best-practices
