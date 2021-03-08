@@ -5,3 +5,4 @@
 - https://acloud.guru/series/serverlessconf-nyc-2019/view/dynamodb-best-practices
 - https://www.youtube.com/watch?v=HaEPXoXVf2k
 - https://www.dynamodbbook.com/
+- https://github.com/chris-armstrong/dynaglue
